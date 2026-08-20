@@ -31,7 +31,7 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#186](https://github.com/hdescottes/GdxGame/issues/186) in [hdescottes/GdxGame](https://github.com/hdescottes/GdxGame)
+1. 💪 Opened PR [#5](https://github.com/hdescottes/AngularPOC/pull/5) in [hdescottes/AngularPOC](https://github.com/hdescottes/AngularPOC)
 2. 🗣 Commented on [#186](https://github.com/hdescottes/GdxGame/issues/186#issuecomment-4895886868) in [hdescottes/GdxGame](https://github.com/hdescottes/GdxGame)
 <!--END_SECTION:activity-->
 
