@@ -31,8 +31,8 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#8](https://github.com/hdescottes/AngularPOC/pull/8) in [hdescottes/AngularPOC](https://github.com/hdescottes/AngularPOC)
-2. 💪 Opened PR [#8](https://github.com/hdescottes/AngularPOC/pull/8) in [hdescottes/AngularPOC](https://github.com/hdescottes/AngularPOC)
+1. 🎉 Merged PR [#9](https://github.com/hdescottes/AngularPOC/pull/9) in [hdescottes/AngularPOC](https://github.com/hdescottes/AngularPOC)
+2. 💪 Opened PR [#9](https://github.com/hdescottes/AngularPOC/pull/9) in [hdescottes/AngularPOC](https://github.com/hdescottes/AngularPOC)
 <!--END_SECTION:activity-->
 
 </details>
